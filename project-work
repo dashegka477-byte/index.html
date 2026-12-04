@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+
+<html lang="uk">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+
+content="width=device-width, initial-scale=1.0">
+
+<title>Портфоліо Дарини</title>
+
+<style>
+
+body {
+
+margin: 0;
+
+background-color: #fffof5;
+
+font-family: Arial, sans-serif;
+
+color: #754056;
+
+}
+
+header {
+
+background-color: #f4bfd5; text-align: center;
+
+padding: 30px;
+
+border-top: 4px solid #dc85ae;
+
+border-bottom: 3px solid #dc85ae;
+
+}
+
+header h1 {
+
+color: #a34470;
+
+font-size: 42px;
+
+margin: 5px;
+
+h2 {
+
+}
+
+text-align: center;
+
+color: #a34470;
+
+font-style: italic;
+
+margin: 50px 10px 35px;
+
+}
+
+container {
+
+display: flex;
+
+gap: 35px;
+
+align-items: flex-start;
+
+padding: 0 25px;.left {
+
+width: 60%;
+
+}
+
+}
+
+.right {
+
+width: 35%;
+
+background-color: #f9dfeb;
+
+border: 3px solid #dc85ae;
+
+padding: 25px;
+
+font-size: 20px;
+
+line-height: 1.8;
+
+.photo {
+
+width: 100%;
+
+height: 510px;
+
+object-fit: cover;
+
+border: 4px solid #dc85ae;
+
+border-radius: 17px;
+
+.extra-photo {
+
+width: 60%;
+
+margin-top: 20px;
+
+border-radius: 20px;
+
+footer {
+
+text-align: center;
+
+background-color: #f4bfd5;
+
+padding: 20px;
+
+margin-top: 30px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header> <h1>Пopтþoлio</h1>
+
+</header><h2>Bce, що не робиться, робиться на краще</h2>
+
+<div class="container">
+
+<div class="left">
+
+<img src="photo.jpg" alt="Фото Дарини" class="photo">
+
+</div>
+
+<div class="right">
+
+<b>Ім'я та прізвище:</b> <p>Дарина Фінь</p>
+
+<b>Дата народження:</b>
+
+<p>16.07.2010</p>
+
+<b>Місце навчання:</b>
+
+<p>Ніжинський міський ліцей</p>
+
+<b>Сфера інтересів:</b> <p>Психологія, біологія, читання</p>
+
+</div>
+
+</div>
+
+<footer>
+
+© 2026 Фінь Дарина
+
+</footer>
+
+</body>
+
+</html>
